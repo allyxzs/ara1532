@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="686" viewBox="0 0 760 686"><rect width="760" height="686" fill="#070b14"/><text x="30" y="42" fill="#fff" font-size="24" font-weight="bold">ARA 1532 — Real Estate Contract Checker</text>
+<text x="30" y="92" fill="#dbeafe" font-size="17">Price</text><rect x="30" y="100" width="560.0" height="18" rx="9" fill="#38bdf8"/><text x="600.0" y="115" fill="#fff" font-size="16">present</text>
+<text x="30" y="156" fill="#dbeafe" font-size="17">Payment schedule</text><rect x="30" y="164" width="560.0" height="18" rx="9" fill="#facc15"/><text x="600.0" y="179" fill="#fff" font-size="16">present</text>
+<text x="30" y="220" fill="#dbeafe" font-size="17">Deadline</text><rect x="30" y="228" width="560.0" height="18" rx="9" fill="#38bdf8"/><text x="600.0" y="243" fill="#fff" font-size="16">present</text>
+<text x="30" y="284" fill="#dbeafe" font-size="17">Penalty</text><rect x="30" y="292" width="560.0" height="18" rx="9" fill="#facc15"/><text x="600.0" y="307" fill="#fff" font-size="16">present</text>
+<text x="30" y="348" fill="#dbeafe" font-size="17">Possession / keys</text><rect x="30" y="356" width="560.0" height="18" rx="9" fill="#38bdf8"/><text x="600.0" y="371" fill="#fff" font-size="16">present</text>
+<text x="30" y="412" fill="#dbeafe" font-size="17">Taxes and fees</text><rect x="30" y="420" width="8.0" height="18" rx="9" fill="#facc15"/><text x="48.0" y="435" fill="#fff" font-size="16">missing</text>
+<text x="30" y="476" fill="#dbeafe" font-size="17">Warranty / defects</text><rect x="30" y="484" width="8.0" height="18" rx="9" fill="#38bdf8"/><text x="48.0" y="499" fill="#fff" font-size="16">missing</text>
+<text x="30" y="540" fill="#dbeafe" font-size="17">Rescission</text><rect x="30" y="548" width="8.0" height="18" rx="9" fill="#facc15"/><text x="48.0" y="563" fill="#fff" font-size="16">missing</text>
+<text x="30" y="604" fill="#dbeafe" font-size="17">Broker fee</text><rect x="30" y="612" width="560.0" height="18" rx="9" fill="#38bdf8"/><text x="600.0" y="627" fill="#fff" font-size="16">present</text>
+</svg>
